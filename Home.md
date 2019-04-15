@@ -1,15 +1,11 @@
-### TEAM GOLF
-
-Welcome to CS151, **section 3**.
-For this project, our goal is to produce two implementations:
-1) A graph editor framework using Javascript using **hard objects**, **Canvas**, and **HTML Tables**
-2) A UML editor ( **class** diagram type)
+Tasks! Always append to this list to keep track of all work done. Use double tildes to cross off finished tasks like ~~this~~. Make sure to date, initial, and follow the format.
 
 ***
 
+(Week 0) Initial set up
+* ~~Meet team members, exchange contact info, set up github~~
+* ~~Set up the wiki, think of how to split up project work~~
+* ~~Set up individual report~~, make 5 commits (SK)
+* Set up individual report, make 5 commits (EZ)
+* Set up individual report, make 5 commits (TZ)
 
-Su Kim
-
-Eugenie Zhu
-
-Thomas Zakharzhevskiy
