@@ -7,8 +7,9 @@ For this project, our goal is to produce two implementations:
 
 ***
 
-Our team is composed of talented developers:
 
 Su Kim
+
 Eugenie Zhu
+
 Thomas Zakharzhevskiy
