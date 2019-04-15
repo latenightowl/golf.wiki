@@ -8,7 +8,7 @@ Tasks! Always append to this list to keep track of all work done. Use double til
 * ~~Set up individual report~~, make 5 commits (SK)
 * Set up individual report, make 5 commits (EZ)
 * Set up individual report, make 5 commits (TZ)
-* Unzip and analyze Violet.jar (__)
+* Unzip and analyze Violet.jar (EZ)
 
 
 
