@@ -1,7 +1,7 @@
 Week 0
 ======
 (4/11) 1:15-2:15: Meet up with team, talk about project, logistics  
-(4/14) 5:00-7:00: Set up wiki, discuss logistics  
+(4/14) 5:00-7:00: Set up wiki, folders, added graders, logistics
 ...  
 Comments: how do we split up this assignment with 3 people hmm..  
 Total hours this week: 3 hours  
