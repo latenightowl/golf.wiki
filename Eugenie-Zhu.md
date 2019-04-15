@@ -4,7 +4,6 @@ Week 1
 <br/><br/>
 4/15 12:15am - 1:00am: Google how to fix the merge conflict. Fixed the merge conflict by using IntelliJ. Learned markdown in order to type this using this website: https://www.markdowntutorial.com/ 
 <br/><br/>
-
 Comments: Next week, I'll be focusing on figuring out how to unzip the Violet jar file, analyzing it, and applying it to our UML class diagram application.
 <br/><br/>
 Total hours this week: 1.5
