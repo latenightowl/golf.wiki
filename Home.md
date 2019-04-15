@@ -10,7 +10,7 @@ Week 0: Initial set up
 * Set up individual report, make 5 commits (TZ)
 
 Week 1
-* Unzip and analyze Violet.jar (EZ)
+* ~~Unzip~~ and analyze Violet.jar (EZ)
 * Create initial UML class diagram application files based on Violet (EZ)
 
 
