@@ -12,6 +12,14 @@ Week 0: Initial set up
 Week 1
 * ~~Unzip~~ and analyze Violet.jar (EZ)
 * Create initial UML class diagram application files based on Violet (EZ)
+* ~~Create basic graph editor with functionality~~ (SK)
+* Use basic graph editor to plan Class Diagram editor
+* discuss the method of implementation
+* Think about adding css to buttons
+* 5 commits, individual reports
+
+Week 2
+* Finish basic functionality
 
 
 
